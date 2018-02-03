@@ -6,4 +6,5 @@ This library have this dependencies:
 - pthon-gtkglext1
 - python-cairo
 - python-opengl
+
 Most of them already installed in most Linux distributions, but in any way check those, specially pthon-gtkglext1, python-opengl and libgtkglext1.

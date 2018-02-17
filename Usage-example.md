@@ -1,6 +1,9 @@
 In your main python module file write:
+
 `import uictl`
+
 `ui = uictl.UiCtl(640, 480, 'data', 'custom')`
+
 `ui.main()`
 
 
